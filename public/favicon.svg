@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121215"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </linearGradient>
+
+    <!-- Metallic Gold Accent Gradient -->
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <!-- Monogram White Gradient -->
+    <linearGradient id="whiteGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="512" height="512" rx="128" fill="url(#bg)"/>
+  
+  <!-- Subtle Border -->
+  <rect x="4" y="4" width="504" height="504" rx="124" fill="none" stroke="rgba(255, 255, 255, 0.12)" stroke-width="8"/>
+
+  <!-- Minimalist Geometric 'A' Monogram -->
+  <!-- Main Outer Apex & Legs -->
+  <path d="M 256 104 L 376 384 H 316 L 256 240 L 196 384 H 136 Z" fill="url(#whiteGrad)"/>
+
+  <!-- Modern Floating Accent Bar (Gold) -->
+  <rect x="190" y="280" width="132" height="32" rx="16" fill="url(#goldAccent)"/>
+
+  <!-- Top Accent Dot -->
+  <circle cx="256" cy="180" r="16" fill="#050505"/>
+</svg>
